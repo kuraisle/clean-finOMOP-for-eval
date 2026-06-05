@@ -1,0 +1,11 @@
+[project]
+name = "clean-finomop-for-eval"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "polars>=1.35.1",
+    "pydantic>=2.12.3",
+    "pydantic-settings>=2.11.0",
+]
